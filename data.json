@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "meta-muse",
+  "name": "Meta Muse",
+  "category": "AI",
+  "description": "Meta Muse: paid SaaS product.",
+  "alternatives": [
+   {
+    "name": "KrewBot",
+    "repo": "krewbot-organization/LocalMuse",
+    "license": "MIT",
+    "description": "Open-source personal assistant for Mac and iPhone: mail, calendar and errands run on your own Mac, with a local model or your Claude/ChatGPT plan."
+   }
+  ]
  }
 ]
