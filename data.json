@@ -2121,6 +2121,12 @@
     "repo": "shivam-taneja/yeet",
     "license": "MIT",
     "description": "Free browser extension that auto cross-posts between X and Threads in both directions, with images. Runs locally, no API keys."
+   },
+   {
+    "name": "Zilfu",
+    "repo": "zilfu/app",
+    "license": "AGPL-3.0",
+    "description": "Open-source social media scheduler for 8 networks with a calendar, analytics, inbox, approvals, REST API, CLI and MCP server. Self-host it for free."
    }
   ]
  },
