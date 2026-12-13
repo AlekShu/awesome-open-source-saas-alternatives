@@ -2805,6 +2805,12 @@
     "repo": "Anil-matcha/Free-AI-Social-Media-Scheduler",
     "license": "MIT",
     "description": "Free open-source AI social media scheduler — self-hostable alternative to Postiz, Buffer, and Hootsuite with built-in AI content generation."
+   },
+   {
+    "name": "Zilfu",
+    "repo": "zilfu/app",
+    "license": "AGPL-3.0",
+    "description": "Open-source social media scheduler for 8 networks with a calendar, analytics, inbox, approvals, REST API, CLI and MCP server. Self-host it for free."
    }
   ]
  },
