@@ -479,6 +479,12 @@
     "repo": "ShishirShastry/evora",
     "license": "MIT",
     "description": "Desktop design tool for Windows, macOS and Linux: works offline, free real-time teamwork, opens Figma .fig files, and AI agents can design in it via MCP."
+   },
+   {
+    "name": "Feega",
+    "repo": "andreabuttarelli/feega",
+    "license": "Apache-2.0",
+    "description": "Click an element in your running app, edit it like in Figma, and the change is written to your source code."
    }
   ]
  },
