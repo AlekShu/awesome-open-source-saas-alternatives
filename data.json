@@ -1221,6 +1221,12 @@
     "repo": "croffasia/itsaplan",
     "license": "AGPL-3.0",
     "description": "Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship pro"
+   },
+   {
+    "name": "Orbit",
+    "repo": "Noveum/orbit",
+    "license": "Apache-2.0",
+    "description": "Open-source, realtime, keyboard-first issue tracker with sprints, projects, docs, GitHub linking and an MCP server. Self-host it or use the free hosted app."
    }
   ]
  },
