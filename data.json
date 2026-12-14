@@ -2729,6 +2729,12 @@
     "repo": "Anil-matcha/Open-AI-Design-Agent",
     "license": "MIT",
     "description": "Open-source AI design agent"
+   },
+   {
+    "name": "HiDesign",
+    "repo": "YujxZJCN/HiDesign",
+    "license": "Apache-2.0",
+    "description": "Open-source prototyping workspace for product teams: align specs, sketch Excalidraw wireframes, and edit live HTML prototypes with your own LLM keys."
    }
   ]
  },
