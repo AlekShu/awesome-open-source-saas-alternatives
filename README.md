@@ -31,6 +31,7 @@ Looking for a free, self-hostable replacement for a paid tool? Find the tool bel
 - [Product](#product)
 - [Education](#education)
 - [Documentation](#documentation)
+- [Health](#health)
 
 ## Productivity
 
@@ -1916,6 +1917,16 @@ Tango: paid SaaS product.
 | Alternative | Description | License | Stars |
 |---|---|---|---|
 | [StepForge](https://github.com/Twest2/StepForge) | Turn your clicks into step-by-step guides. A free, local-first desktop app for Windows and Linux: record a task, edit the steps, then export to PDF, Word, Power | Apache-2.0 | ★ 20 |
+
+## Health
+
+### InsideTracker
+
+Paid platform for tracking blood biomarkers and receiving personalized health recommendations.
+
+| Alternative | Description | License | Stars |
+|---|---|---|---|
+| [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) | Stores blood test records in the browser and charts biomarker trends. PDF extraction uses a user-supplied OpenAI key. | AGPL-3.0 |  |
 
 ## Notes
 

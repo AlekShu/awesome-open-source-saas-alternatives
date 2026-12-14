@@ -3840,5 +3840,19 @@
     "description": "Typed TypeScript client for direct social-platform publishing and reading, with optional managed backends."
    }
   ]
+ },
+ {
+  "slug": "insidetracker",
+  "name": "InsideTracker",
+  "category": "Health",
+  "description": "Paid platform for tracking blood biomarkers and receiving personalized health recommendations.",
+  "alternatives": [
+   {
+    "name": "Bloodboy",
+    "repo": "ashugaev/bloodboy-biomarkers-tracker",
+    "license": "AGPL-3.0",
+    "description": "Stores blood test records in the browser and charts biomarker trends. PDF extraction uses a user-supplied OpenAI key."
+   }
+  ]
  }
 ]
